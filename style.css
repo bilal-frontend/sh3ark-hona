@@ -1,0 +1,570 @@
+body{
+    margin: 0;
+    direction:rtl;
+    scroll-behavior: smooth;
+}
+
+
+/* start navbar */
+.navbar{
+    background-color: #eaeafb;
+    padding: 0 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    height:70px;
+    position: sticky;
+    top: 0px;
+    z-index: 1000;
+}
+
+.navbarlink {
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    gap: 50px;
+}
+
+.navbarlink a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+
+.navbarlink a:hover{
+    color: blue;
+}
+
+.navbarlink,h1{
+    margin: 0;
+}
+
+.navbar-btn{
+    border: none;
+    background-color:#5b54cc;
+    padding:10px;
+    color: #eaeafb;
+    border-radius: 10px;
+    font-size: 20px;
+    transition: 1s;
+}
+
+.navbar-btn:hover{
+    background-color: #4d45c7;
+    padding:12px;
+
+}
+
+.navbarbars{
+    display: none;
+}
+
+/* end navbar */
+
+/* start home */
+.home{
+    background-color: #c0beeb;
+    padding:0 200px;
+}
+.home-title{
+    text-align: center;
+    padding: 100px 0;
+}
+
+.home .home-title h1{
+    font-size: 60px;
+}
+
+.home .home-title p{
+    font-size: 30px;
+}
+
+.home-btn{
+    border: none;
+    background-color:#5b54cc;
+    padding:10px;
+    color: #eaeafb;
+    border-radius: 10px;
+    font-size: 25px;
+    transition: 1s;
+}
+
+.home-btn:hover{
+    background-color: #4d45c7;
+    padding:12px;
+
+}
+
+/* end home */
+/* start about */
+.about{
+    background-color:#eaeafb;
+    padding:0 200px;
+}
+
+.about-title{
+    text-align: center;
+    padding: 100px 0;
+}
+
+.about .about-title h1{
+    font-size: 60px;
+}
+
+.about .about-title p{
+    font-size: 25px;
+}
+/* end about */
+
+/* start portfoulio */
+.portfoulio{
+    background-color:#c0beeb;
+    padding:50px 50px;
+}
+
+.portfoulio-title{
+    text-align: center;
+    padding: 100px 0;
+}
+
+.portfoulio .portfoulio-title h1{
+    font-size: 50px;
+}
+
+.portfoulio-title{
+    padding: 0;
+}
+
+.portfoulio .portfoulio-title p{
+    font-size: 25px;
+}
+
+.portfoulio-cards{
+    width:30%;
+    background-color: #eaeafb;
+    border-radius: 15px 15px 15px 15px;
+}
+
+.portfoulio-cardss{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.portfoulio-cards:hover{
+    transform: scale(1.1);
+    transition: 1s;
+    filter: drop-shadow(10px 7px 20px black);
+}
+
+.portfoulio-cards-title{
+    padding: 25px 10px;
+}
+
+.portfoulio-cards-img img{
+    border-radius: 15px 15px 0px 0px;
+    width:100%;
+}
+
+/* end portfoulio */
+
+/* start contact */
+.contact{
+    background-color:#eaeafb;
+    padding:0 200px;
+}
+.contact-title{
+    text-align: center;
+    padding: 100px 0;
+}
+
+.contact .contact-title h1{
+    font-size: 60px;
+}
+
+.contact .contact-title p{
+    font-size: 30px;
+}
+
+.contact-btn{
+    border: none;
+    background-color:#5b54cc;
+    padding:10px;
+    color: #eaeafb;
+    border-radius: 10px;
+    font-size: 25px;
+    transition: 1s;
+}
+
+.contact-btn:hover{
+    background-color: #4d45c7;
+    padding:12px;
+
+}
+
+/* end contact */
+
+/* start page  */
+.page{
+    background-color: black;
+    text-align: center;
+    padding: 15px;
+}
+.page-link a{
+    text-decoration: none;
+    font-size: 20px;
+    color: #eaeafb;
+    padding: 0 15px;
+}
+
+.page-link a:hover{
+    color:#5b54cc;
+}
+
+.page-title h1{
+    color: #eaeafb;
+    font-size:20px;
+    padding:15px 0;
+}
+/* end page  */
+
+/* start responsive designe */
+
+/* start 768px - 936px salito */
+@media (min-width:768px) and (max-width:936px){
+    .home{
+    padding:0 100px;
+   }
+   .home .home-title h1{
+    font-size: 50px;
+   }
+
+
+   .navbarlink {
+    gap: 20px;
+   }
+
+
+
+
+   .about .about-title h1{
+    font-size: 50px;
+   }
+   .about{
+    padding:0 100px;
+   }
+
+   
+   .portfoulio .portfoulio-title h1{
+    font-size: 50px;
+   }
+   .portfoulio-cards{
+    width:100%;
+   }
+
+
+   .contact .contact-title h1{
+    font-size: 50px;
+   }
+   .contact{
+    padding:0 100px;
+   }
+   .portfoulio-cards-title p{
+    font-size: 30px;
+   }
+}
+/* end 768px - 936px salito */
+
+/* start 441px - 767px  */
+@media (min-width:441px) and (max-width:767px){
+    .navbar{
+        padding: 0 25px;
+        position: relative;
+        height: 50px;
+        position:sticky;
+    }
+    .navbar .navbar-logo h1{
+        font-size:25px;
+    }
+    .navbar-btn{
+        width: 60%;
+    }
+    .navbarlink.active{
+        opacity: 1;
+    }
+    .navbarlink{
+        gap:10px ;
+        position: absolute;
+        top:50px;
+        left: 0;
+        width: 100%;
+        background-color:#eaeafb;
+        flex-direction: column;
+        padding:15px 0px;
+        align-items: center;
+        opacity:0;
+    }
+    .navbarbars{
+    display: block;
+    font-size:25px;
+    width:30px;
+    height: 30px;
+    position: relative;
+   }
+   .barss i{
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    width: max-content;
+    height:max-content;
+    opacity: 0;
+    cursor: pointer;
+   }
+   .barss i.active{
+    opacity:1;
+   }
+    
+
+    .home{
+    padding:0 50px;
+   }
+   .home .home-title h1{
+    font-size: 15px;
+   }
+   .home .home-title p{
+    font-size: 10px;
+   }
+   .home-btn{
+    padding:5px;
+    border-radius: 5px;
+    font-size: 8px;
+    transition: 1s;
+   }
+   .home-btn:hover{
+    padding:7px;
+   }
+   .home-title{
+    padding: 40px 0;
+   }
+
+
+
+
+   .about .about-title h1{
+    font-size: 15px;
+   }
+   .about .about-title p{
+    font-size: 10px;
+   }
+   .about{
+    padding:0 50px;
+   }
+   .about-title{
+    padding: 40px 0;
+   }
+
+   
+   .portfoulio .portfoulio-title h1{
+    font-size: 15px;
+   }
+   .portfoulio .portfoulio-title p{
+    font-size: 10px;
+   }
+   .portfoulio-cards{
+    width:100%;
+   }
+   .portfoulio-cards-title p{
+    font-size: 10px;
+   }
+   .portfoulio-cards-title h1{
+    font-size: 15px;
+   }
+   .portfoulio .portfoulio-title h1{
+    font-size: 15px;
+   }
+
+
+   .contact .contact-title h1{
+    font-size: 15px;
+   }
+   .contact .contact-title P{
+    font-size: 10px;
+   }
+   .contact{
+    padding:0 100px;
+   }
+   .contact-title{
+    padding: 25px 0;
+   }
+   .contact-btn{
+    padding:3px;
+    border-radius: 3px;
+    font-size: 10px;
+    transition: 1s;
+   }
+   .contact-btn:hover{
+    padding:5px;
+   }
+
+
+   .page-title h1{
+    font-size:15px;
+   }
+   .page-link a{
+    font-size:15px;
+   }
+}
+/* end 441px - 767px  */
+
+/* start 320px - 440px salito */
+@media (min-width:320px) and (max-width:440px){
+    .navbar{
+        padding: 0 25px;
+        position: relative;
+        height: 50px;
+        position:sticky;
+    }
+    .navbar .navbar-logo h1{
+        font-size:25px;
+    }
+    .navbar-btn{
+        width: 60%;
+    }
+    
+
+
+
+    .navbarlink.active{
+        opacity: 1;
+    }
+    .navbarlink{
+        gap:10px ;
+        position: absolute;
+        top:50px;
+        left: 0;
+        width: 100%;
+        background-color:#eaeafb;
+        flex-direction: column;
+        padding:15px 0px;
+        align-items: center;
+        opacity:0;
+    }
+    .navbarbars{
+    display: block;
+    font-size:25px;
+    width:30px;
+    height: 30px;
+    position: relative;
+   }
+   .barss i{
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    width: max-content;
+    height:max-content;
+    opacity: 0;
+    cursor: pointer;
+   }
+   .barss i.active{
+    opacity:1;
+   }
+
+
+
+
+
+    .home{
+    padding:0 50px;
+   }
+   .home .home-title h1{
+    font-size: 15px;
+   }
+   .home .home-title p{
+    font-size: 10px;
+   }
+   .home-btn{
+    padding:5px;
+    border-radius: 5px;
+    font-size: 10px;
+    transition: 1s;
+   }
+   .home-btn:hover{
+    background-color: #4d45c7;
+    padding:7px;
+   }
+   .home-title{
+    padding: 40px 0;
+   }
+
+
+
+
+   .about .about-title h1{
+    font-size: 15px;
+   }
+   .about .about-title p{
+    font-size: 10px;
+   }
+   .about{
+    padding:0 50px;
+   }
+   .about-title{
+    padding: 40px 0;
+   }
+
+   
+   .portfoulio .portfoulio-title h1{
+    font-size: 15px;
+   }
+   .portfoulio .portfoulio-title p{
+    font-size: 10px;
+   }
+   .portfoulio-cards{
+    width:100%;
+   }
+   .portfoulio-cards-title p{
+    font-size: 10px;
+   }
+   .portfoulio-cards-title h1{
+    font-size: 15px;
+   }
+   .portfoulio .portfoulio-title h1{
+    font-size: 15px;
+   }
+
+
+   .contact .contact-title h1{
+    font-size: 15px;
+   }
+   .contact .contact-title P{
+    font-size: 10px;
+   }
+   .contact{
+    padding:0 100px;
+   }
+   .contact-title{
+    padding: 25px 0;
+   }
+   .contact-btn{
+    padding:3px;
+    border-radius: 3px;
+    font-size: 10px;
+    transition: 1s;
+   }
+   .contact-btn:hover{
+    padding:5px;
+   }
+
+
+   .page-title h1{
+    font-size:15px;
+   }
+   .page-link a{
+    font-size:15px;
+   }
+}
+/* end 320px - 440px salito */
+
+
+/* end responsive designe*/
